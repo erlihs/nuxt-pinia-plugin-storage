@@ -1,0 +1,11 @@
+{
+  "name": "nuxt-pinia-plugin-storage-playground",
+  "private": true,
+  "scripts": {
+    "build": "nuxi build",
+    "dev": "nuxi dev",
+    "generate": "nuxi generate",
+    "preview": "nuxi preview",
+    "postinstall": "nuxi prepare"
+  }
+}
